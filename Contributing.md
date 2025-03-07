@@ -34,7 +34,9 @@ Since the Status Wiki uses GitHub’s built-in wiki feature, you can **edit page
 5. In most cases add a concise commit message summarising your edits.  
 6. Click **"Save Page"**.  
 
-Your changes will be immediately visible in the wiki.  
+Your changes will be immediately visible in the wiki.
+
+📖 **[GitHub Wiki Guide - Adding Pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages#adding-wiki-pages)** – Official GitHub documentation on adding and editing wiki pages.
 
 ### ➕ 2. Adding a New Page  
 
@@ -47,7 +49,9 @@ To create a new page:
 5. Link your new page from relevant existing pages.  
 6. Click **"Save Page"** to publish.
 
-### 🔍 3. Writing Style and Guidelines  
+#📖 **[GitHub Wiki Guide - Editing Pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages#editing-wiki-pages)** – Detailed instructions on creating new wiki pages.  
+
+## 🔍 3. Writing Style and Guidelines  
 
 To keep the wiki clear, structured, and aligned with Status and Logos communication principles, please follow these best practices:  
 
@@ -75,6 +79,7 @@ By following these guidelines, the wiki remains an authoritative, collaborative,
 - **[Join the Status Community](https://discord.status.im/)** – Ask questions and discuss contributions.  
 - **[Browse the Wiki](https://github.com/status-im/status-wiki/wiki)** – Explore existing content.  
 - **[Check Open Issues](https://github.com/status-im/status-wiki/issues)** – See pending documentation tasks.  
+- **[Read the GitHub Wiki Guide](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)** – Official guide on using GitHub Wikis. 
 - **[Read the Logos Voice Guide](https://guide.logos.co/voice/)** – Ensure your contributions align with the Logos communication style.  
 
 ---
