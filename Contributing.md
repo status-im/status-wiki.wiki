@@ -13,17 +13,13 @@ This is a collaborative knowledge base, and we encourage everyone, Core Contribu
 
 There are several ways you can contribute to this wiki:  
 
-#### 1️⃣ Edit Existing Pages  
-If you find outdated information, unclear phrasing, or missing details, you can edit pages directly in the GitHub wiki.  
+**1️⃣ Edit Existing Pages :** If you find outdated information, unclear phrasing, or missing details, you can edit pages directly in the GitHub wiki.  
 
-#### 2️⃣ Add New Pages  
-If a key topic is missing, **create a new wiki page** following the structure outlined below.  
+**2️⃣ Add New Pages :** If a key topic is missing, **create a new wiki page** following the structure outlined below.  
 
-#### 3️⃣ Improve Structure and Navigation  
-Suggest improvements to how pages are organised, linked, and categorised.  
+**3️⃣ Improve Structure and Navigation :** Suggest improvements to how pages are organised, linked, and categorised.  
 
-#### 4️⃣ Link to Key Resources  
-Ensure important resources, such as [the Status Manifesto](https://status.app/), [Logos](https://logos.co/), and [Waku](https://waku.org/), are properly referenced.  
+**4️⃣ Link to Key Resources :** Ensure important resources, such as [the Status Manifesto](https://status.app/), [Logos](https://logos.co/), and [Waku](https://waku.org/), are properly referenced.  
 
 ## 🔄 Contribution Workflow  
 
