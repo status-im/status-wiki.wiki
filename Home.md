@@ -5,11 +5,10 @@ This wiki is a **collaborative knowledge base** for everything related to Status
 ## 🌱 Getting Started
 
 - **[About Status](./about-status)** – Learn about the mission, values, and goals of Status.
-- **[How to Contribute](./contributing.md)** – A guide on how to update and contribute to the wiki.
-- **[Governance & Decision-Making](./governance.md)** – Information on how decisions are made within Status.
-- **[Policies & Guidelines](./policies.md)** – A collection of policies relevant to working within Status.
-- **[Technical Documentation](./technical.md)** – Guides and references for Status-related technologies.
-- **[FAQs](./faq.md)** – Frequently asked questions.
+- **[How to Contribute](./Contributing)** – A guide on how to update and contribute to the wiki.
+- **[Governance & Decision-Making](./governance.md)** – [TODO] Information on how decisions are made within Status.
+- **[Policies & Guidelines](./policies.md)** – [TODO] A collection of policies relevant to working within Status.
+- **[Technical Documentation](./technical.md)** – [TODO] Guides and references for Status-related technologies.
 
 ## ✨ Key Principles
 
