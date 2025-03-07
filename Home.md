@@ -27,7 +27,7 @@ Status is built upon a core set of principles outlined in the [Status Manifesto]
 ## 🛠 Technical Documentation
 
 - **[⚠️ TODO] [Status App Architecture](./architecture)**
-- **[Architectural Decision Records (ADRs)](./adr/index)**
+- **[Architectural Decision Records (ADRs)](./ADRs)**
 
 ## 🔍 Search the Wiki
 
