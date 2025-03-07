@@ -13,6 +13,8 @@ This wiki is a **collaborative knowledge base** for everything related to Status
 
 ## ✨ Key Principles
 
+Status is built upon a core set of principles outlined in the [Status Manifesto](https://status.app/manifesto), which guide its development and community governance. In alignment with these principles, Status follows our **wiki-specific guidelines** to ensure its documentation remains valuable:
+
 - **Open Collaboration** – Anyone can contribute to the knowledge base.
 - **Transparency** – Documentation should reflect how things work in Status.
 - **Continuous Improvement** – Information evolves as the organisation grows.
