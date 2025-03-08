@@ -39,4 +39,4 @@ To propose a new ADR:
 
 ---  
 
-💡 *ADRs help build a strong, transparent, and well-documented technical foundation for Status. Every decision matters—help us keep track of them! 🚀*  
+💡 *ADRs help build a strong, transparent, and well-documented technical foundation for Status. Every decision matters, help us keep track of them! 🚀*  
