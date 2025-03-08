@@ -21,21 +21,6 @@ Each ADR follows a **consistent format** to ensure clarity and ease of reference
 4️⃣ **Decision** – The chosen approach and justification.  
 5️⃣ **Consequences** – The expected impact of this decision, including trade-offs.  
 
-## 📂 ADR Index  
-
-[⚠️ TODO]
-
-Below is a list of documented ADRs in this wiki:  
-
-| ADR Number | Title | Status |  
-|------------|--------------------------------|-------------|  
-| ADR-001 | [Change in Truncated Chat Key Display Format](./ADR‐001:-Change-in-Truncated-Chat-Key-Display-Format) | Accepted |
-
-📌 **[View All ADRs](./)**  
-
-- [[ADRs/page1]]
-- [[ADRs/page2]]
-
 ## ✍️ How to Propose a New ADR  
 
 To propose a new ADR:  
