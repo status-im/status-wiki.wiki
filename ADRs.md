@@ -33,6 +33,9 @@ Below is a list of documented ADRs in this wiki:
 
 📌 **[View All ADRs](./)**  
 
+- [[ADRs/page1]]
+- [[ADRs/page2]]
+
 ## ✍️ How to Propose a New ADR  
 
 To propose a new ADR:  
