@@ -1,4 +1,8 @@
-# Architectural Decision Records (ADRs)  
+# Architectural Decision Records (ADRs)
+
+## 📂 ADR Index
+
+This is a list of documented ADRs in this wiki:  📌 View all our ADRs in the [[ADR Index]]
 
 ## 📜 What Are ADRs?  
 
@@ -25,10 +29,10 @@ Each ADR follows a **consistent format** to ensure clarity and ease of reference
 
 To propose a new ADR:  
 
-1. **Check for existing ADRs** – Ensure that a similar decision has not already been recorded.  
-2. **Follow the ADR template** – Use the [[ADR Template]] to maintain consistency.  
-3. **Write the ADR** – Clearly explain the problem, context, decision, and consequences.  
-4. **Submit for review** – Share the ADR for discussion and approval.  
+1. **Check for existing ADRs** - Ensure that a similar decision has not already been recorded.  
+2. **Follow the ADR template** - Use the [[ADR Template]] to maintain consistency.  
+3. **Write the ADR** - Clearly explain the problem, context, decision, and consequences.  
+4. **Submit for review** - Share the ADR for discussion and approval.  
 
 ## 🔗 Related Resources  
 
