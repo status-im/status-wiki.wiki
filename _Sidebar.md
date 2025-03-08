@@ -1,0 +1,7 @@
+- [Home](https://github.com/status-im/status-wiki/wiki)
+- [About Status](https://github.com/status-im/status-wiki/wiki/About-Status)
+- [ADRs](https://github.com/status-im/status-wiki/wiki/ADRs)
+  - [ADRs page1](https://github.com/status-im/status-wiki/wiki/ADRs-page1)
+  - [adrs test home](https://github.com/status-im/status-wiki/wiki/adrs-test-home)
+  - [ADR‐001: Change in Truncated Chat Key Display Format](https://github.com/status-im/status-wiki/wiki/ADR%E2%80%90001:-Change-in-Truncated-Chat-Key-Display-Format)
+- [Contributing](https://github.com/status-im/status-wiki/wiki/Contributing)
