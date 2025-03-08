@@ -41,7 +41,7 @@ Below is a list of documented ADRs in this wiki:
 To propose a new ADR:  
 
 1. **Check for existing ADRs** – Ensure that a similar decision has not already been recorded.  
-2. **Follow the ADR template** – Use the [ADR Template](./ADR-template.md) to maintain consistency.  
+2. **Follow the ADR template** – Use the [[ADR Template]] to maintain consistency.  
 3. **Write the ADR** – Clearly explain the problem, context, decision, and consequences.  
 4. **Submit for review** – Share the ADR for discussion and approval.  
 
