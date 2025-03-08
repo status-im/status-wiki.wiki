@@ -8,7 +8,7 @@ This wiki is a **collaborative knowledge base** for everything related to Status
 - **[How to Contribute](./Contributing)** – A guide on how to update and contribute to the wiki.
 - [⚠️ TODO] **[[Governance]]** – Information on how decisions are made within Status.
 - [⚠️ TODO] **[[Policies]]** – A collection of policies relevant to working within Status.
-- [⚠️ TODO] **[Technical Documents](#-technical-documentation)** – Guides and references for Status-related technologies.
+- **[Technical Documents](#-technical-documentation)** – Guides and references for Status-related technologies.
 
 ## ✨ Key Principles
 
@@ -25,6 +25,8 @@ Status is built upon a core set of principles outlined in the [Status Manifesto]
 3. **Submit your changes** – Open a pull request to propose updates.
 
 ## 🛠 Technical Documentation
+
+[⚠️ TODO] 
 
 - **[⚠️ TODO] [Status App Architecture](./architecture)**
 - **[[Architectural-Decision-Records-(ADRs)]]**
