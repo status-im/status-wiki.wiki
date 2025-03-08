@@ -1,5 +1,5 @@
-- [Home](https://github.com/status-im/status-wiki/wiki)
-- [About Status](https://github.com/status-im/status-wiki/wiki/About-Status)
-- [[Architectural-Decision-Records-(ADRs)]]
-  - [ADR‐001: Change in Truncated Chat Key Display Format](https://github.com/status-im/status-wiki/wiki/ADR%E2%80%90001:-Change-in-Truncated-Chat-Key-Display-Format)
-- [Contributing](https://github.com/status-im/status-wiki/wiki/Contributing)
+- [[Home]]
+- [[About Status]]
+- [[Architectural Decision Records (ADRs)]]
+  - [[ADR‐001: Change in Truncated Chat Key Display Format]]
+- [[Contributing]]
