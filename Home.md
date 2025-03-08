@@ -53,7 +53,7 @@ The **Status project** is built on a collection of open-source repositories, eac
 
 ## 🔍 Search the Wiki
 
-Use the search bar at the top of the page to quickly find relevant information.
+Use the search bar at the top of the page to quickly find relevant information, or [the advanced search functionality here]( https://github.com/search?q=repo%3Astatus-im%2Fstatus-wiki+&type=wikis)
 
 ---
 
