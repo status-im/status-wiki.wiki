@@ -1,5 +1,6 @@
 - [[Home]]
 - [[About Status]]
 - [[Architectural Decision Records (ADRs)]]
-  - [[ADR‐001: Change in Truncated Chat Key Display Format]]
+  - [[ADR-Index]]
+    - [[ADR‐001: Change in Truncated Chat Key Display Format]]
 - [[Contributing]]
