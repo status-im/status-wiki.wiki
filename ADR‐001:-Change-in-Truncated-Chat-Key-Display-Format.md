@@ -1,5 +1,3 @@
-# ADR-001: Change in Truncated Chat Key Display Format
-
 ## Status
 **Accepted**
 
