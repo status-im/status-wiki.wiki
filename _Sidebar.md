@@ -3,5 +3,5 @@
 - [[Contributing]]
 - [[Architectural Decision Records (ADRs)]]
   - [[ADR Template]]
-  - [[ADR-Index]]
+  - [[ADR Index]]
     - [[ADR‐001: Change in Truncated Chat Key Display Format]]
