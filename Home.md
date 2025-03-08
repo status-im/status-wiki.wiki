@@ -24,6 +24,26 @@ Status is built upon a core set of principles outlined in the [Status Manifesto]
 2. **Edit or create new pages** – Follow the [contribution guide](./Contributing) for best practices.
 3. **Submit your changes** – Open a pull request to propose updates.
 
+## 🏗️ Status GitHub Repositories  
+
+The **Status project** is built on a collection of open-source repositories, each serving a specific function in the ecosystem. Below is a list of key repositories and their purposes.  
+
+### 🌐 Core Repositories  
+
+| Repository | Description |  
+|------------|------------------------------------------------|  
+| **[status-im/status-go](https://github.com/status-im/status-go)** | The Status backend, providing the core network and protocol logic. |  
+| **[status-im/status-mobile](https://github.com/status-im/status-mobile)** | The Status mobile application—messaging, wallet, and Web3 browser for iOS and Android. |  
+| **[status-im/status-desktop](https://github.com/status-im/status-desktop)** | The Status desktop application for private messaging, wallet and Web3 interactions. |  
+
+### 📜 Supporting Repositories  
+
+| Repository | Description |  
+|------------|------------------------------------------------|  
+| **[status-im/specs](https://github.com/status-im/specs)** | Technical specifications for Status protocols and architecture. |  
+| **[status-im/status-wiki](https://github.com/status-im/status-wiki)** | This wiki—documentation for contributors and the community. |  
+
+
 ## 🛠 Technical Documentation
 
 [⚠️ TODO] 
