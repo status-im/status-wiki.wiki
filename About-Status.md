@@ -4,7 +4,7 @@
 
 [Status](https://status.app) is a **Superapp** designed to function in a privacy-preserving and peer-to-peer manner. As a sovereign communication tool that enables private, secure, and censorship-resistant messaging, browsing, and transactions. It is an open-source, decentralised platform designed to empower individuals and communities with complete control over their communication and digital interactions.  
 
-At its core, Status is more than just an app—it is part of a broader movement within the [Internet Freedom Technologies (IFT)](https://free.technology/) that aims to build a foundation of self-sovereign, networked societies, where individuals can communicate, transact, and govern without reliance on centralised authorities.  
+At its core, Status is more than just an app—it is part of a broader movement within the [Institute of Free Technology (IFT)](https://free.technology/) that aims to build a foundation of self-sovereign, networked societies, where individuals can communicate, transact, and govern without reliance on centralised authorities.  
 
 It integrates three core verticals:
 
