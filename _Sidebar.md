@@ -1,6 +1,6 @@
 - [Home](https://github.com/status-im/status-wiki/wiki)
 - [About Status](https://github.com/status-im/status-wiki/wiki/About-Status)
-- [[Architectural-Decision-Records]]
+- [[Architectural-Decision-Records-(ADRs)]]
   - [[Architectural-Decision-Records-(ADRs)]]
   - [ADRs page1](https://github.com/status-im/status-wiki/wiki/ADRs-page1)
   - [adrs test home](https://github.com/status-im/status-wiki/wiki/adrs-test-home)
