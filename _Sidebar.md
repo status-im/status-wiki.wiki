@@ -4,4 +4,5 @@
 - [[Architectural Decision Records (ADRs)]]
   - [[ADR Template]]
   - [[ADR Index]]
+    - [[ADR‐000: Adopt Architecture Decision Records]]
     - [[ADR‐001: Change in Truncated Chat Key Display Format]]
