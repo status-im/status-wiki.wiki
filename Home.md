@@ -50,6 +50,8 @@ The **Status project** is built on a collection of open-source repositories, eac
 
 - **[⚠️ TODO] [Status App Architecture](./architecture)**
 - **[[Architectural-Decision-Records-(ADRs)]]**
+- **[[User Stories]]**
+- **[⚠️ TODO][[Specs]]** Just link to the specs repo
 
 ## 🔍 Search the Wiki
 
