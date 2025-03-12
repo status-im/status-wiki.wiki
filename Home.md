@@ -46,12 +46,14 @@ The **Status project** is built on a collection of open-source repositories, eac
 
 ## 🛠 Technical Documentation
 
+- [[Architectural-Decision-Records-(ADRs)]]
+- [status-im/specs](https://github.com/status-im/specs)
+- [`status-go` documentation:](https://zealous-polka-dc7.notion.site/status-go-4fbe361e8e75484abeadadc80dd4dcdc)
+
 [⚠️ TODO] 
 
-- **[⚠️ TODO] [Status App Architecture](./architecture)**
-- **[[Architectural-Decision-Records-(ADRs)]]**
 - **[[User Stories]]**
-- **[⚠️ TODO][[Specs]]** Just link to the specs repo
+- **[⚠️ TODO] [Status App Architecture](./architecture)**
 
 ## 🔍 Search the Wiki
 
