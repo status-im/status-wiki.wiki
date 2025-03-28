@@ -1,4 +1,4 @@
-# ADR-003: Move Android Logs to Protected App Data Folder
+# ADR-002: Move Android Logs to Protected App Data Folder
 
 **Status:** Draft\
 **Date:** 2025-03-11\
