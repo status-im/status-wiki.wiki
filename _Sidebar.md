@@ -1,4 +1,5 @@
 - [[Home]]
+- [🔍 Search](https://github.com/search?q=repo%3Astatus-im%2Fstatus-wiki+&type=wikis)
 - [[About Status]]
 - [[Contributing]]
 - [[Architectural Decision Records (ADRs)]]
