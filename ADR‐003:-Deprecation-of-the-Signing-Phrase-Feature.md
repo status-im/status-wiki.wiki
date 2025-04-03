@@ -4,8 +4,8 @@
 
 - **Status:** Draft
 - **Date:** 2025-04-03
-- **Deciders:** @volo, @0xM3R, @Samuel
-- **Participants:** @Alisher, @icaro, @campo, @Ben, @Pedro, @felicio.cc
+- **Deciders:** @volo, @Pedro
+- **Participants:** @Alisher, @0xM3R, @Samuel, @icaro, @campo, @Ben, @Pedro, @felicio.cc
 - **Context:** Status app (Desktop and Mobile)
 
 ## TL;DR
