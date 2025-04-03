@@ -7,3 +7,4 @@
   - [[ADR Index]]
     - [[ADR‐000: Adopt Architecture Decision Records]]
     - [[ADR‐001: Change in Truncated Chat Key Display Format]]
+    - [[ADR‐002: Move Android Logs to Protected App Data Folder]]
