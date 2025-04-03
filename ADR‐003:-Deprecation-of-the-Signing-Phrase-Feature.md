@@ -33,6 +33,8 @@ The following analysis was conducted by @Samuel to evaluate the Signing Phraseâ€
 
 Further breakdowns of each attack vector confirmed that the Signing Phrase provides no meaningful protection against the most likely or impactful phishing strategies. In nearly all cases, the phrase either does not appear or relies too heavily on user attentiveness.
 
+See [[Threat Model Analysis: Signing Phrase Feature]] for more details.
+
 ## Decision
 
 We will deprecate and remove the Signing Phrase feature from both the Desktop and Mobile Status apps.
