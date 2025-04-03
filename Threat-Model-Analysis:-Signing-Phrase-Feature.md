@@ -57,4 +57,4 @@ The table below summarises the main threat vectors relevant to the Status app an
 ## Conclusion
 While the Signing Phrase was a well-intentioned feature, its value is marginal given real-world usage and the nature of modern attack vectors. The feature does not prevent the most likely phishing or spoofing attacks and should not be relied on as a meaningful line of defence. More modern security tools such as transaction simulation, origin warnings, and signed UI modals provide a stronger, more user-friendly path forward.
 
-This threat analysis supports the architectural decision to deprecate the Signing Phrase feature.
+This threat analysis supports the architectural decision to deprecate the Signing Phrase feature. See [[ADR‐003: Deprecation of the Signing Phrase Feature]]
