@@ -63,7 +63,7 @@ The rationale is:
 ## Alternatives Considered
 
 1. **Retain the feature**: Rejected due to low efficacy and UX friction.
-2. **Redesign the feature*: Rejected: no version of the static phrase seems effective against modern phishing tactics.
+2. **Redesign the feature**: Rejected: no version of the static phrase seems effective against modern phishing tactics.
 3. **Replace with dynamic protections**: Preferred. This aligns with industry standards (e.g. transaction simulation, domain warnings).
 
 ## Next Steps
