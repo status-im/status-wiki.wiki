@@ -1,4 +1,4 @@
-# FURPS Analysis — Chatbot Ecosystem
+# FURPS Analysis Chatbot Ecosystem
 
 ## Functionality
 - Support a range of bot types, including:
